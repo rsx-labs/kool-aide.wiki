@@ -1,1 +1,1 @@
-### [How to Setup Dev Environment](/docs/how_to_setup_devenv.md)
+### [How to Setup Dev Environment](https://github.com/rsx-labs/kool-aide/blob/master/docs/how_to_setup_devenv.md)
