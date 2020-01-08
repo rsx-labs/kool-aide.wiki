@@ -1,5 +1,3 @@
-# kool-aide wiki
-
 This is the reference page for kool-aide. It includes developer notes and how to's.
 
 ## what is kool-aide?
