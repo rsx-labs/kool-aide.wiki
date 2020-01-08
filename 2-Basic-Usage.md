@@ -62,15 +62,15 @@ Note:  Kool-aide is in active development, the sample shown above may change.
 
 ## Generating reports
   
-Detailed discussion can be found on this link : [How to generate reports](/docs/how_to_generate_report.md)
+Detailed discussion can be found on this link : [How to generate reports](https://github.com/rsx-labs/kool-aide/blob/master/docs/how_to_generate_report.md)
 
 ## Retrieving data
 
-Detailed discussion can be found on this link : [How to retrieve data](/docs/how_to_get_data.md)
+Detailed discussion can be found on this link : [How to retrieve data](https://github.com/rsx-labs/kool-aide/blob/master/docs/how_to_get_data.md)
 
 ## Inserting data
 
-Detailed discussion can be found on this link : [How to insert data](/docs/how_to_add_data.md)
+Detailed discussion can be found on this link : [How to insert data](https://github.com/rsx-labs/kool-aide/blob/master/docs/how_to_add_data.md)
 
 ## Updating data
 
