@@ -1,1 +1,4 @@
-This is a custom sidebar
+# Home 
+# Installation
+# Basic Usage
+# Developer Notes
