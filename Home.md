@@ -6,5 +6,5 @@ This is the reference page for kool-aide. It includes developer notes and how to
 
 ## How to use this wiki?
 
-Just like any wiki's, even wiki leaks, the contents are designed to be read :) Links are provided for specific topics. Since this is open source, feel free to contribute. And yes, there's a link on how to contribute!
+Just like any wiki's, even wiki leaks, the contents are designed to be read :) Links are provided for specific topics. Since this is open source, feel free to contribute. Please visit our [main page](https://rsx-labs.github.io/) for more details.
 
