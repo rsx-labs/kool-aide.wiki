@@ -6,5 +6,5 @@ Kool-aide is a wannabe command line interface for AIDE. Currently, most of its f
 
 ## How to use this wiki?
 
-Just like any wiki's, even wiki leaks, are designed to be read :) Links are provided for specific topics. Since this is open source, feel free to contribute. And yes, there's a link to how to contribute!
+Just like any wiki's, even wiki leaks, the contents are designed to be read :) Links are provided for specific topics. Since this is open source, feel free to contribute. And yes, there's a link on how to contribute!
 
